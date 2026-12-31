@@ -137,3 +137,5 @@ CONFIG_PACKAGE_kmod-xdp-sockets-diag=y
 
 
 
+CONFIG_KERNEL_DEBUG_INFO=y
+# CONFIG_KERNEL_DEBUG_INFO_REDUCED is not set
